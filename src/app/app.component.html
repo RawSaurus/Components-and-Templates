@@ -1,0 +1,24 @@
+<app-header></app-header>
+<div id="dashboard">
+  <app-dashboard-item
+    [img]="{src: 'status.png', alt: 'Signal symbol'}"
+    title="Server Status"
+    >
+    <app-server-status></app-server-status>
+  </app-dashboard-item>
+
+  <app-dashboard-item
+    [img]="{ src: 'globe.png', alt: 'A globe'}"
+    title="Traffic"
+    >
+    <app-traffic></app-traffic>
+  </app-dashboard-item>
+
+  <app-dashboard-item
+    [img]="{src: 'list.png', alt: 'A list of items'}"
+    title="Supprt Tickets"
+    >
+    <app-support-tickets></app-support-tickets>
+  </app-dashboard-item>
+
+</div>
